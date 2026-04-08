@@ -31,7 +31,7 @@ const mensProducts: ShowcaseProduct[] = [
     slug: "urban-pulse-knit",
   },
   {
-    src: "https://images.unsplash.com/photo-1595950652756-1c3580a1e0b0?w=600&q=80",
+    src: "https://images.unsplash.com/photo-1605733160314-4fc7dac4bb16?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDd8fHNob2VzfGVufDB8fDB8fHww",
     name: "Studio Slip-On",
     price: 99,
     sale: false,

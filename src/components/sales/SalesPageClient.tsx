@@ -25,10 +25,10 @@ export function SalesPageClient() {
         <FlashSaleSection onQuickView={setQuick} />
         <CategoryDealsSection />
         <TopDealsSection onQuickView={setQuick} />
-        <LimitedOfferBanner />
+        {/* <LimitedOfferBanner /> */}
         <WhyShopWithUsSection />
         <TestimonialsSection />
-        <NewsletterSection />
+        {/* <NewsletterSection /> */}
       </main>
       <Footer />
       <CartSidebar />

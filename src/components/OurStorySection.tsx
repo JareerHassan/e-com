@@ -6,7 +6,7 @@ export function OurStorySection() {
       <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
         <div className="relative aspect-[4/3] overflow-hidden rounded-[var(--radius-xl)] shadow-[var(--shadow-card)] lg:aspect-square">
           <Image
-            src="https://images.unsplash.com/photo-1556906781-e4fccdbcc19d?w=900&q=85"
+            src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHNob2VzfGVufDB8fDB8fHww"
             alt="Lumina design studio and product craftsmanship"
             fill
             className="object-cover"

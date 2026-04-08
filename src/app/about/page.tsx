@@ -29,7 +29,7 @@ export default function AboutPage() {
         <StatsSection />
         <TestimonialsSection />
         <CallToActionSection />
-        <NewsletterSection />
+        {/* <NewsletterSection /> */}
       </main>
       <Footer />
       <CartSidebar />

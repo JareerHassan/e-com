@@ -15,7 +15,7 @@ const womensProducts: ShowcaseProduct[] = [
     slug: "aria-heel-sandal",
   },
   {
-    src: "https://images.unsplash.com/photo-1515347619252-60a937bf547a?w=600&q=80",
+    src: "https://images.unsplash.com/photo-1543508282-5c1f427f023f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTR8fHNob2VzfGVufDB8fDB8fHww",
     name: "Luxe Stride Loafer",
     price: 119,
     sale: false,
@@ -46,7 +46,7 @@ export function WomensProductsSection() {
   return (
     <section
       id="womens"
-      className="border-t border-[var(--color-border)] bg-[linear-gradient(180deg,#fdf2f8_0%,#ffffff_45%)] px-4 py-[var(--space-section)] sm:px-6 lg:px-8"
+      className="border-t border-[var(--color-border)] px-4 py-[var(--space-section)] sm:px-6 lg:px-8"
     >
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">

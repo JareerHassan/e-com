@@ -117,7 +117,7 @@ export function MensPageClient() {
         </section>
         <FeaturedBanner />
         <WhyChooseUsSection />
-        <NewsletterSection />
+        {/* <NewsletterSection /> */}
       </main>
       <Footer />
       <CartSidebar />

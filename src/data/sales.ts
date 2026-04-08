@@ -62,7 +62,7 @@ export const flashSaleProducts: SaleDealProduct[] = [
     id: "flash-4",
     name: "Studio Slip-On",
     image:
-      "https://images.unsplash.com/photo-1595950652756-1c3580a1e0b0?w=600&q=80",
+      "https://images.unsplash.com/photo-1605408499391-6368c628ef42?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHNob3NlfGVufDB8fDB8fHww",
     originalPrice: 129,
     salePrice: 79,
     discountPercent: 0,

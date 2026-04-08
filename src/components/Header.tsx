@@ -107,11 +107,10 @@ export function Header() {
                 key={link.label}
                 href={link.href}
                 data-active={active ? "true" : "false"}
-                className={`nav-link-underline relative whitespace-nowrap px-2 py-2 text-xs font-medium transition-colors lg:px-3 lg:text-sm ${
-                  active
+                className={`nav-link-underline relative whitespace-nowrap px-2 py-2 text-xs font-medium transition-colors lg:px-3 lg:text-sm ${active
                     ? "text-[var(--color-primary)]"
                     : "text-[var(--color-text-muted)] hover:text-[var(--color-primary)]"
-                }`}
+                  }`}
               >
                 {link.label}
               </Link>
@@ -163,11 +162,10 @@ export function Header() {
       </div>
 
       <div
-        className={`fixed inset-x-0 top-[57px] z-30 max-h-[calc(100vh-57px)] overflow-y-auto border-b border-[var(--color-border)] bg-[var(--color-bg)] px-4 py-4 shadow-lg transition-all duration-300 md:hidden ${
-          mobileOpen
+        className={`fixed inset-x-0 top-[57px] z-30 max-h-[calc(100vh-57px)] overflow-y-auto border-b border-[var(--color-border)] bg-[var(--color-bg)] px-4 py-4 shadow-lg transition-all duration-300 md:hidden ${mobileOpen
             ? "visible translate-y-0 opacity-100"
             : "invisible -translate-y-2 opacity-0 pointer-events-none"
-        }`}
+          }`}
       >
         <nav className="flex flex-col gap-1">
           {navLinks.map((link) => (
@@ -175,11 +173,10 @@ export function Header() {
               key={`m-${link.label}`}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className={`rounded-lg px-4 py-3 text-base font-medium transition-colors ${
-                isNavActive(link.href)
+              className={`rounded-lg px-4 py-3 text-base font-medium transition-colors ${isNavActive(link.href)
                   ? "bg-[var(--color-muted-bg)] text-[var(--color-primary)]"
                   : "text-[var(--color-text)] hover:bg-[var(--color-muted-bg)] hover:text-[var(--color-primary)]"
-              }`}
+                }`}
             >
               {link.label}
             </Link>

@@ -38,14 +38,15 @@ export function FaqPageClient() {
       <Header />
       <main className="flex-1">
         <FAQHeroSection />
-        <SearchFAQSection value={query} onChange={setQuery} />
         <FAQCategories active={category} onChange={setCategory} />
+        <SearchFAQSection value={query} onChange={setQuery} />
+
         <FAQAccordionSection
           key={filtered.map((i) => i.id).join("|")}
           items={filtered}
         />
         <SupportSection />
-        <NewsletterSection />
+        {/* <NewsletterSection /> */}
       </main>
       <Footer />
       <CartSidebar />

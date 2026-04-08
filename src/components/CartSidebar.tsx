@@ -35,16 +35,14 @@ export function CartSidebar() {
     <>
       <div
         role="presentation"
-        className={`fixed inset-0 z-50 bg-black/40 backdrop-blur-sm transition-opacity duration-300 ${
-          cartOpen ? "opacity-100" : "pointer-events-none opacity-0"
-        }`}
+        className={`fixed inset-0 z-50 bg-black/40 backdrop-blur-sm transition-opacity duration-300 ${cartOpen ? "opacity-100" : "pointer-events-none opacity-0"
+          }`}
         onClick={() => setCartOpen(false)}
         aria-hidden={!cartOpen}
       />
       <aside
-        className={`fixed right-0 top-0 z-[60] flex h-full w-full max-w-full flex-col bg-[var(--color-bg)] shadow-2xl transition-transform duration-300 ease-out sm:max-w-md ${
-          cartOpen ? "translate-x-0" : "translate-x-full"
-        }`}
+        className={`fixed right-0 top-0 z-[60] flex h-full w-full max-w-full flex-col bg-[var(--color-bg)] shadow-2xl transition-transform duration-300 ease-out sm:max-w-md ${cartOpen ? "translate-x-0" : "translate-x-full"
+          }`}
         aria-hidden={!cartOpen}
         aria-label="Shopping cart"
       >
@@ -144,9 +142,8 @@ export function CartSidebar() {
           <Link
             href="/checkout"
             onClick={() => setCartOpen(false)}
-            className={`btn-gradient flex w-full items-center justify-center rounded-full py-4 text-center text-base font-semibold transition-transform hover:scale-[1.02] ${
-              items.length === 0 ? "pointer-events-none opacity-50" : ""
-            }`}
+            className={`btn-gradient flex w-full items-center justify-center rounded-full py-4 text-center text-base font-semibold transition-transform hover:scale-[1.02] ${items.length === 0 ? "pointer-events-none opacity-50" : ""
+              }`}
             aria-disabled={items.length === 0}
           >
             Checkout

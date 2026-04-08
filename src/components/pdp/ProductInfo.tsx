@@ -68,11 +68,10 @@ function StarRating({ value }: { value: number }) {
       {Array.from({ length: 5 }).map((_, i) => (
         <svg
           key={i}
-          className={`h-5 w-5 ${
-            i < full || (i === full && partial)
+          className={`h-5 w-5 ${i < full || (i === full && partial)
               ? "text-[var(--color-primary)]"
               : "text-[var(--color-border)]"
-          }`}
+            }`}
           fill="currentColor"
           viewBox="0 0 24 24"
         >

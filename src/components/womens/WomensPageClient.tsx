@@ -131,7 +131,7 @@ export function WomensPageClient() {
         <FeaturedCollectionSection />
         <StyleInspirationSection />
         <WhyChooseUsSection />
-        <NewsletterSection />
+        {/* <NewsletterSection /> */}
       </main>
       <Footer />
       <CartSidebar />

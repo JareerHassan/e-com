@@ -20,7 +20,7 @@ export default function Home() {
         <SaleBanner />
         <FeaturesSection />
         <TestimonialsSection />
-        <NewsletterSection />
+        {/* <NewsletterSection /> */}
       </main>
       <Footer />
       <CartSidebar />

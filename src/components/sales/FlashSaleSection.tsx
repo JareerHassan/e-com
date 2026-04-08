@@ -46,7 +46,7 @@ export function FlashSaleSection({ onQuickView }: Props) {
           </div>
         </div>
 
-        <div className="mt-10 hidden gap-6 lg:grid lg:grid-cols-4 xl:grid-cols-5">
+        <div className="mt-10 hidden gap-6 lg:grid lg:grid-cols-4 xl:grid-cols-4">
           {flashSaleProducts.map((p) => (
             <SalesDealCard
               key={p.id}

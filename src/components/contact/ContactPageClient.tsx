@@ -21,8 +21,8 @@ export function ContactPageClient() {
         <ContactFormSection />
         <MapSection />
         <ContactSupportSection />
-        <FAQLinkSection />
-        <NewsletterSection />
+        {/* <FAQLinkSection /> */}
+        {/* <NewsletterSection /> */}
       </main>
       <Footer />
       <CartSidebar />
